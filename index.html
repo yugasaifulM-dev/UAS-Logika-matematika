@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>UAS Logika Matematika - Zakat</title>
+    <link rel="stylesheet" href="zakat.css" />
+  </head>
+  <body>
+    <nav class="navigasi">
+      <a href="tentang.html">Tentang</a>
+      <a href="panduan.html">Panduan</a>
+      <a href="hukum.html">Hukum Logika</a>
+      <a href="dalil.html">Dalil</a>
+      <a href="tabel.html">Tabel kebenaran</a>
+      <a href="algo.html">Algoritma</a>
+      
+    </nav>
+
+    <div class="container">
+
+      <h2>UAS Logika Matematika Zakat</h2>
+
+      
+
+      <div id="step1">
+        <h3>Pilih Jenis Zakat</h3>
+        <button onclick="pilihZakat('fitrah')">Zakat Fitrah</button>
+        <button onclick="pilihZakat('mal')">Zakat Mal</button>
+      </div>
+
+      <div id="step2" class="hidden">
+        <div id="fitrahInputs" class="hidden">
+          <h3>Input Zakat Fitrah</h3>
+          <label>Jumlah Jiwa:</label>
+          <input type="number" id="jiwa" placeholder="Masukkan jumlah jiwa" />
+        </div>
+
+        <div id="malInputs" class="hidden">
+          <h3>Input Zakat Mal</h3>
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkEmas"
+              onchange="toggleInput('checkEmas','emas')"
+            />
+            Jumlah Emas (gram):</label
+          >
+          <input
+            type="number"
+            id="emas"
+            placeholder="Masukkan jumlah emas"
+            disabled
+          /><br />
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkHaul"
+              onchange="toggleInput('checkHaul','haul')"
+            />
+            Lama Kepemilikan (tahun):</label
+          >
+          <input
+            type="number"
+            id="haul"
+            placeholder="Masukkan tahun"
+            disabled
+          /><br />
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkGaji"
+              onchange="toggleInput('checkGaji','gaji')"
+            />
+            Penghasilan per Bulan (Rp):</label
+          >
+          <input
+            type="number"
+            id="gaji"
+            placeholder="Masukkan gaji"
+            disabled
+          /><br />
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkPerniagaan"
+              onchange="toggleInput('checkPerniagaan','perniagaan')"
+            />
+            Nilai Perniagaan (Rp):</label
+          >
+          <input
+            type="number"
+            id="perniagaan"
+            placeholder="Masukkan perniagaan"
+            disabled
+          /><br />
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkKG"
+              onchange="toggleInput('checkKG','KG')"
+            />
+            Nilai Pertanian (KG):</label
+          >
+          <input
+            type="number"
+            id="KG"
+            placeholder="Masukkan pertanian"
+            disabled
+          /><br />
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkInvestasi"
+              onchange="toggleInput('checkInvestasi','investasi')"
+            />
+            Nilai Investasi (Rp):</label
+          >
+          <input
+            type="number"
+            id="investasi"
+            placeholder="Masukkan investasi"
+            disabled
+          /><br />
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkTabungan"
+              onchange="toggleInput('checkTabungan','tabungan')"
+            />
+            Nilai Tabungan (Rp):</label
+          >
+          <input
+            type="number"
+            id="tabungan"
+            placeholder="Masukkan tabungan"
+            disabled
+          /><br />
+
+          <label
+            ><input
+              type="checkbox"
+              id="checkRikaz"
+              onchange="toggleInput('checkRikaz','rikaz')"
+            />
+            Harta Rikaz (temuan) (Rp):</label
+          >
+          <input
+            type="number"
+            id="rikaz"
+            placeholder="Masukkan rikaz"
+            disabled
+          /><br />
+        </div>
+
+        <h3>Pilih Golongan Mustahik</h3>
+        <div class="mustahik">
+          <label><input type="checkbox" value="Fakir" /> Fakir</label>
+          <label><input type="checkbox" value="Miskin" /> Miskin</label>
+          <label><input type="checkbox" value="Amil" /> Amil</label>
+          <label><input type="checkbox" value="Muallaf" /> Muallaf</label>
+          <label><input type="checkbox" value="Riqab" /> Riqab</label>
+          <label><input type="checkbox" value="Gharim" /> Gharim</label>
+          <label
+            ><input type="checkbox" value="Fi Sabilillah" /> Fi
+            Sabilillah</label
+          >
+          <label><input type="checkbox" value="Ibnu Sabil" /> Ibnu Sabil</label>
+        </div>
+
+        <div class="btn-area">
+          <button onclick="cekZakat()">Cek Zakat</button>
+          <button class="back" onclick="kembali()">Kembali</button>
+          <button class="reset" onclick="refreshHalaman()">Refresh</button>
+        </div>
+
+        <div class="hasil">
+          <p id="status"></p>
+          <p id="hasil"></p>
+          <p id="distribusi"></p>
+        </div>
+
+        <div class="penjelasan" id="penjelasan"></div>
+      </div>
+    </div>
+    <div></div>
+
+    <script src="zakat.js"></script>
+  </body>
+</html>

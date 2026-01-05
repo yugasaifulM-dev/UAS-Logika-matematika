@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabel Kebenaran</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-[url('gambarIslam.jpg')] bg-cover bg-center bg-no-repeat">
+
+  <!-- Overlay -->
+  <div class="min-h-screen bg-green-900/80 flex flex-col items-center justify-center p-4">
+
+    <h1 class="text-white text-3xl font-bold mb-6 text-center">
+      Tabel Kebenaran
+    </h1>
+
+    <div class="w-full max-w-4xl bg-green-50 rounded-xl shadow-xl overflow-hidden">
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-green-500 text-white">
+          <tr>
+            <th class="p-4">Harta</th>
+            <th class="p-4">Haul</th>
+            <th class="p-4">Wajib Zakat</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-800">
+          <tr class="border-b hover:bg-green-100">
+            <td class="p-4">Emas 100 gram</td>
+            <td class="p-4">Dimiliki lebih dari 1 tahun</td>
+            <td class="p-4 font-semibold text-green-700">
+              Wajib membayar zakat
+            </td>
+          </tr>
+          <tr class="border-b hover:bg-green-100">
+            <td class="p-4">Uang Rp 2.000.000.000</td>
+            <td class="p-4">Dimiliki bulan lalu</td>
+            <td class="p-4 text-red-600 font-semibold">
+              Tidak wajib zakat
+            </td>
+          </tr>
+          <tr class="border-b hover:bg-green-100">
+            <td class="p-4">Emas 10 gram</td>
+            <td class="p-4">Dimiliki lebih dari 1 tahun</td>
+            <td class="p-4 text-red-600 font-semibold">
+              Tidak wajib zakat
+            </td>
+          </tr>
+          <tr class="hover:bg-green-100">
+            <td class="p-4">Uang Rp 50.000.000</td>
+            <td class="p-4">Dimiliki sejak 2 bulan lalu</td>
+            <td class="p-4 text-red-600 font-semibold">
+              Tidak wajib zakat
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Tombol Kembali -->
+    <a href="index.html"
+       class="mt-6 px-6 py-2 bg-green-800 text-white font-semibold rounded-lg shadow hover:bg-green-600 transition">
+       Kembali
+    </a>
+
+  </div>
+
+</body>
+</html>
